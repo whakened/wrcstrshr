@@ -1,0 +1,15 @@
+body {
+	background-color: #000;
+	color: #fff;
+	font-family: Arial;
+	font-weight: bold;
+	max-width: 100%;
+	overflow-x: hidden;
+}
+
+.tape-a {
+	width: 110%;
+	background-image: repeating-linear-gradient(45deg,#000,#000 20px,#da0 20px,#da0 40px);
+	color: #fff;
+	text-shadow: #000 1px 1px, #000 1px -1px, #000 -1px 1px, #000 -1px -1px;
+}
