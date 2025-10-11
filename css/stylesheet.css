@@ -1,74 +1,208 @@
 body {
-    background-color: #333;
-    text-align: center;
+    padding: 5vh 10vw;
+    background-color: #06001B; 
+    height: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     font-family: 'Inter', sans-serif;
-    padding: 4.375rem 0rem;
+    background-image: linear-gradient(to bottom, #06001B, #1B0A09);
+
+    animation-name: none;
+    animation-duration: 30000ms;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
 }
-.horiz-center {
-    margin: auto;
+div {
+    border-radius: 1vw;
+    background-color: #311F54;
+    padding: 1vh 1vw;
+    color: #fff;
+    font-size: 1rem;
+    background-image: linear-gradient(to bottom, #311F54, #0F0626)
+}
+h3 {
+    color: #fff;
+    border-radius: 1vw;
+    padding: 0.25vw;
+    align-self: left;
+    background: linear-gradient(to right, #fff, #fff0, #fff0);
+    background-image: url("https://wrcstrshr.netlify.app/logo.png");
+    background-blend-mode: difference;
+    background-size: 50vw;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-color: #ffffffaa;
+    text-shadow: #000 2px 2px, #000 2px -2px, #000 -2px 2px, #000 -2px -2px;
+    width: 25%;
+}
+#oneko {
+    border-radius: 0;
+    background-color: #311F5400;
+    padding: 0vh 0vw;
+    margin: none;
+    font-size: 10vw;
+    height: inherit;
+    background-image: none;
+}
+#evil-hover:hover span {
+    display: none;
+}
+#evil-hover:hover:before {
+    content: "I HATE CSS";
+}
+.hidecontent > * {
+    opacity: 100%;
+    transition: opacity 0.3s;
+}
+.hidecontent:not(:hover) > * {
+    opacity: 0%;
+    transition: opacity 0.3s;
+}
+::-webkit-scrollbar {
+    background: linear-gradient(to bottom, #040014, #0F0605);
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #110B1E, #1F0B0A);
+    border-radius: 15px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #1A112D, #3D1614);
+    border-radius: 15px;
+}
+.header + br + .contain ~ div {
+    margin-top: 2vh;
+}
+.contain {
+    border-radius: 1vw;
+    padding: 0vh 0vw;
+}
+.row {
+    border-radius: 1vw;
+    padding: 0vh 0vw;
+    display: flex;
+    justify-content:stretch;
+    background-image: none;
+    background: none;
+    line-height:200%;
+}
+ul {
+    line-height:200%;
+}
+.custom-spacing p {
+    line-height:200%;
+}
+.row > div {
+    flex-basis: 100%;
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+    height: inherit;
+    overflow:hidden;
+    overflow-wrap:break-word;
+}
+.flex-item:first-child {
+    margin-left: 0vw;
+    margin-right: 0.5vw;
+}
+.flex-item:last-child{
+    margin-left: 0.5vw;
+    margin-right: 0vw;
+}
+.header {
     text-align: center;
+    letter-spacing: 1vw;
+    font-size: 3rem;
+    color: #06001B;
+    background-color: none;
 }
-.clearfix::after {
-    content: "";
-    clear: both;
-    display: table;
+.subheader {
+    text-align: center;
+    letter-spacing: 1vw;
+    font-size: 1.75rem;
+    color: #06001B;
+    background-color: #ffffff00;
+    background-image: none;
 }
-.c0 {
-    background-color: #101119;
+.header > .header-text {
+    background-image: url("https://wrcstrshr.netlify.app/logo.png");
+    background-blend-mode: difference;
+    background-size: 50vw;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #fff;
+    margin: 0vh 5vw;
+    border-radius: 5rem 1rem;
+    text-shadow: #fff 2px 2px, #fff 2px -2px, #fff -2px 2px, #fff -2px -2px;
 }
-.c1 {
-    background-color: #181925;
+.subheader > .header-text {
+    background-image: url("https://wrcstrshr.netlify.app/logo.png");
+    background-blend-mode: difference;
+    background-size: 50vw;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #fff;
+    margin: 0vh 5vw;
+    border-radius: 5rem 1rem;
+    text-shadow: #fff 2px 2px, #fff 2px -2px, #fff -2px 2px, #fff -2px -2px;
+    width: 75%;
+    margin-left: 12.5%;
+    line-height: 125%;
 }
-.c2 {
-    background-color: #4b0066;
+.row > .flex-item > .subheader > .header-text {
+    background-size: 25vw;
 }
-.c5 {
-    background-color: #f5f3f5;
+.fadeout {
+    background: linear-gradient(to bottom, #311F5477, #0F062600);
 }
-.text-c2 {
-    color: #4b0066;
-    font-weight: 500;
+.inl-b {
+    display: inline-block;
 }
-.text-c4 {
-    color: #bd3ce8;
-    font-weight: 500;
+.quart { 
+    width: calc(97.5% / 4 - 2.25vw);
+    margin-left: 0.75vw;
+    overflow-wrap: break-word;
 }
-.text-c5 {
-    color: #f5f3f5;
-    font-weight: 100;
-    font-family: 'Poppins', sans-serif;
+.fquart  {
+    width: calc(97.5% / 4 - 2.25vw);
+    margin-left: 0vw;
+    overflow-wrap: break-word;
 }
-.text-white-bg {
-    background-color: #f5f3f5;
-    color: #101119;
-    width: calc(100% - 6.25rem);
-    margin-left: 3.125rem;
+.half {
+    width: 47%;
+    overflow-wrap: break-word;
 }
-.label {
-    letter-spacing: 0.313rem;
-    margin-left: 6.25rem;
-    width: calc(100% - 200px);
+.full {
+    width: 97.5%;
+    overflow-wrap: break-word;
 }
-.thin {
-    font-weight: 10;
+.left {
+    float: left;
 }
-.thinspaced {
-    letter-spacing: 0.063rem;
+.right {
+    float: right;
 }
-.footer-text {
-    color: #393756;
-    font-weight: 100;
+.decotext {
+    text-align: center;
+    font-size: 3rem;
+	background: linear-gradient(to bottom, #110B1E, #3D1614);
+    background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+    letter-spacing: -2px;
 }
-.large-container {
-    margin-top: 3.125rem;
-    margin-bottom: 0rem;
-    padding-top: 0.313rem;
-    padding-bottom: 0.313rem;
-    overflow: hidden;
+.decocontain {
+    background: none;
+}
+.decotextb {
+    text-align: center;
+    font-size: 3rem;
+    margin-top: -6rem;
+    letter-spacing: -2px;
 }
 .fancy-text {
+    color: #bd3ce8;
+    --glare: #f5f5f5;
 	animation: fancyText 5s ease-in-out infinite;
-	background: linear-gradient(-60deg, #bd3ce8, #bd3ce8, #f5f3f5, #bd3ce8, #f5f3f5);
+	background: linear-gradient(-60deg, currentColor, currentColor, var(--glare), currentColor, var(--glare));
 	background-size: 300%;
 	-webkit-background-clip: text;
 	background-clip: text;
@@ -80,73 +214,28 @@ body {
 	50% {background-position: 100% 50%;}
     100% {background-position: 200% 50%;}
 }
-a {
-	animation: linkText 5s ease-in-out infinite;
-	background: linear-gradient(-60deg, #22aaa1, #22aaa1, #4ce0d2, #22aaa1, #4ce0d2);
+.scary-ghost-text {
+	animation: scaryGhostText 5s ease-in-out infinite;
+	background: linear-gradient(-60deg, transparent, transparent, #f5f3f5, transparent);
 	background-size: 300%;
-    -webkit-background-clip: text;
+	-webkit-background-clip: text;
 	background-clip: text;
 	-webkit-text-fill-color: transparent;
-    font-weight: 800;
+    font-weight: 500;
 }
-@keyframes linkText {
+@keyframes scaryGhostText {
 	0% {background-position: 50% 50%;}
 	50% {background-position: 100% 50%;}
     100% {background-position: 200% 50%;}
 }
-.youtube-link {
-	animation: youtubeLink 6s ease-in-out infinite;
-	background: linear-gradient(-60deg, #ff0000, #ff0000, #fff);
-	background-size: 300%;
-    -webkit-background-clip: text;
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
-    font-weight: 500;
+
+/* SPIN !!!! YEAJH */
+
+@-webkit-keyframes spin {
+    from { -webkit-transform: rotate(0deg); }
+    to { -webkit-transform: rotate(360deg); }
 }
-@keyframes youtubeLink {
-	0% {background-position: 50% 50%;}
-	50% {background-position: 100% 50%;}
-	100% {background-position: 200% 50%;}
-}
-.github-link {
-	animation: githubLink 6s ease-in-out infinite;
-	background: linear-gradient(-60deg, #171515, #171515, #fff);
-	background-size: 300%;
-    -webkit-background-clip: text;
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
-    font-weight: 500;
-}
-@keyframes githubLink {
-	0% {background-position: 50% 50%;}
-	50% {background-position: 100% 50%;}
-	100% {background-position: 200% 50%;}
-}
-.twitch-link {
-	animation: twitchLink 6s ease-in-out infinite;
-	background: linear-gradient(-60deg, #6441ae, #6441ae, #fff);
-	background-size: 300%;
-    -webkit-background-clip: text;
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
-    font-weight: 500;
-}
-@keyframes twitchLink {
-	0% {background-position: 50% 50%;}
-	50% {background-position: 100% 50%;}
-	100% {background-position: 200% 50%;}
-}
-.twitter-link {
-	animation: twitterLink 6s ease-in-out infinite;
-	background: linear-gradient(-60deg, #1da1f2, #1da1f2, #fff);
-	background-size: 300%;
-    -webkit-background-clip: text;
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
-    font-weight: 500;
-}
-@keyframes twitterLink {
-	0% {background-position: 50% 50%;}
-	50% {background-position: 100% 50%;}
-	100% {background-position: 200% 50%;}
+@keyframes spin {
+    from { transform:rotate(0deg); }
+    to { transform:rotate(360deg); }
 }
