@@ -8,8 +8,9 @@ body {
 }
 
 .tape-a {
-	width: 110%;
+	width: 101%;
 	background-image: repeating-linear-gradient(45deg,#000,#000 20px,#da0 20px,#da0 40px);
 	color: #fff;
+	font-size: 4px;
 	text-shadow: #000 1px 1px, #000 1px -1px, #000 -1px 1px, #000 -1px -1px;
 }
